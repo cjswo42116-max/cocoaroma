@@ -1,0 +1,27 @@
+# SPA CoCoAroma — search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+
+# AI search & assistant crawlers (explicitly allowed)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://spacocoaroma.com/sitemap.xml

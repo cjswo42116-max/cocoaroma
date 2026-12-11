@@ -49,14 +49,25 @@
   <link rel="stylesheet" href="assets/css/style.css?v=20261201">
   <link rel="preload" as="image" href="assets/img/hero.jpg">
 
-  <script type="application/ld+json">
+  <script type="application/ld+json" id="ld-spa">
   {
     "@context": "https://schema.org",
     "@type": "DaySpa",
+    "@id": "https://spacocoaroma.com/#spa",
     "name": "SPA CoCoAroma",
+    "alternateName": [
+      "함덕코코아로마",
+      "코코아로마",
+      "Hamdeok CoCoAroma",
+      "CoCoAroma Spa Jeju"
+    ],
     "url": "https://spacocoaroma.com/",
-    "image": "https://spacocoaroma.com/assets/img/hero.jpg",
-    "description": "Private aroma spa near Hamdeok Beach, Jeju. Bamboo therapy, aroma sauna, Jeju aroma therapy. English menu, booking via WhatsApp.",
+    "inLanguage": "en",
+    "description": "Private aroma spa near Hamdeok Beach, Jeju Island, Korea. Bamboo therapy (Signature Reset), Jeju aroma therapy with hot stones, and warm aroma sauna. English menu and consultation. Book via WhatsApp.",
+    "image": [
+      "https://spacocoaroma.com/assets/img/hero.jpg",
+      "https://spacocoaroma.com/assets/img/traveler.jpg"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "2F, Shinhyup Bank Building, 550 Sinbuk-ro, Jocheon-eup",
@@ -64,11 +75,370 @@
       "addressRegion": "Jeju-do",
       "addressCountry": "KR"
     },
-    "telephone": "+82-10-3072-1527",
+    "hasMap": "https://maps.google.com/?q=SPA+CoCoAroma+550+Sinbuk-ro+Jocheon-eup+Jeju",
+    "telephone": "+82-64-783-8782",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "telephone": "+82-10-3072-1527",
+        "url": "https://wa.me/821030721527",
+        "availableLanguage": [
+          "English",
+          "Korean"
+        ],
+        "description": "Bookings and questions by WhatsApp message"
+      }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "21:00"
+      }
+    ],
     "priceRange": "₩50,000–₩300,000",
+    "currenciesAccepted": "KRW",
+    "paymentAccepted": "Cash, Credit Card, Apple Pay",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Treatments",
+      "itemListElement": [
+        {
+          "@type": "OfferCatalog",
+          "name": "Signature Reset",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Deep Renewal",
+                "description": "gently warmed bamboo",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Clear Renewal",
+                "description": "cooled bamboo, gentle on sensitive skin",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head",
+                "description": "from the cervical spine to the scalp",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head · All-in-One",
+                "description": "neck, shoulders and scalp as one flow",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Focused Body",
+                "description": "a focused release centered on the back",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Full Body",
+                "description": "long-held tension throughout the body",
+                "duration": "PT90M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Jeju Aroma Therapy",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Back Full Body",
+                "description": "hands-on care for the back of the body",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body · Abdomen Excluded",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body Complete · Abdomen Included",
+                "duration": "PT130M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Facial",
+                "description": "face only",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Back",
+                "description": "body work in service of the face",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Full Body · Abdomen Excluded",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Aroma Sauna",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 200000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna",
+                "description": "mineral salt · hands · thermal dome",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 300000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna · All-in-One",
+                "description": "every step flows as one, finishing with a mineral facial",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Add-ons",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Foot Therapy",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Kids’ Growth Therapy",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mini Facial",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Scalp Therapy",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Add Time",
+                "duration": "PT30M"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://wa.me/821030721527",
+        "actionPlatform": [
+          "https://schema.org/DesktopWebPlatform",
+          "https://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "Reservation",
+        "name": "Spa treatment booking"
+      }
+    },
     "sameAs": [
       "https://www.instagram.com/_coco_aroma",
       "https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html"
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you speak English?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Enough to take good care of you. Our menu and consultation are in English, and we’re used to welcoming travelers. If anything’s unclear, WhatsApp us anytime."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to book in advance?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We recommend booking a day or two ahead — evenings fill up first. For same-day, message us; if there’s an open room, you’re welcome."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can we come together?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — we have private single rooms, and rooms for two or three when you come together. Tell us your group size when you book."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I wear or bring?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nothing special. Gowns and everything you need are prepared. Just arrive 10 minutes early for your foot bath."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I pay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apple Pay, Mastercard, Visa and all major cards, or cash — in Korean won. 10% VAT is added for card payments."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I tip?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No — tipping isn’t customary in Korea. A kind review means more to us."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the oil scented?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jeju Aroma Therapy uses a water-soluble, unscented oil, so nothing distracts from the work of the therapist’s hands. Any remaining oil is wiped away cleanly to finish."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "I’m pregnant / I have a condition. Can I still come?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Please tell us when you book so we can prepare the right care for you — and consult your therapist for treatment specifics."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I bring my kids?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Children are welcome with a parent — Kids’ Growth Therapy (60 min) is on our menu."
+        }
+      }
     ]
   }
   </script>

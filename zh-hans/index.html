@@ -50,14 +50,25 @@
   <link rel="stylesheet" href="../assets/css/style.css?v=20261201">
   <link rel="preload" as="image" href="../assets/img/hero.jpg">
 
-  <script type="application/ld+json">
+  <script type="application/ld+json" id="ld-spa">
   {
     "@context": "https://schema.org",
     "@type": "DaySpa",
+    "@id": "https://spacocoaroma.com/#spa",
     "name": "SPA CoCoAroma",
+    "alternateName": [
+      "함덕코코아로마",
+      "코코아로마",
+      "Hamdeok CoCoAroma",
+      "CoCoAroma Spa Jeju"
+    ],
     "url": "https://spacocoaroma.com/zh-hans/",
-    "image": "https://spacocoaroma.com/assets/img/hero.jpg",
-    "description": "位于济州咸德海水浴场旁的私人芳疗SPA。竹子疗程、芳香桑拿、济州芳香疗法。英文菜单，WhatsApp预约。",
+    "inLanguage": "zh-Hans",
+    "description": "位于韩国济州岛咸德海水浴场旁的私人芳疗SPA。竹子疗程（Signature Reset）、济州芳香疗法与热石、芳香桑拿。英文菜单与咨询，WhatsApp预约。",
+    "image": [
+      "https://spacocoaroma.com/assets/img/hero.jpg",
+      "https://spacocoaroma.com/assets/img/traveler.jpg"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "2F, Shinhyup Bank Building, 550 Sinbuk-ro, Jocheon-eup",
@@ -65,11 +76,378 @@
       "addressRegion": "Jeju-do",
       "addressCountry": "KR"
     },
-    "telephone": "+82-10-3072-1527",
+    "hasMap": "https://maps.google.com/?q=SPA+CoCoAroma+550+Sinbuk-ro+Jocheon-eup+Jeju",
+    "telephone": "+82-64-783-8782",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "telephone": "+82-10-3072-1527",
+        "url": "https://wa.me/821030721527",
+        "availableLanguage": [
+          "English",
+          "Korean"
+        ],
+        "description": "Bookings and questions by WhatsApp message"
+      }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "21:00"
+      }
+    ],
     "priceRange": "₩50,000–₩300,000",
+    "currenciesAccepted": "KRW",
+    "paymentAccepted": "Cash, Credit Card, Apple Pay",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Treatments",
+      "itemListElement": [
+        {
+          "@type": "OfferCatalog",
+          "name": "Signature Reset",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Deep Renewal",
+                "description": "轻柔加温的竹子",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Clear Renewal",
+                "description": "冰镇竹子，适合敏感肌肤",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head",
+                "description": "从颈椎到头皮",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head · All-in-One",
+                "description": "颈、肩、头皮一气呵成",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Focused Body",
+                "description": "以背部为中心的集中放松",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Full Body",
+                "description": "全身长期累积的紧绷",
+                "duration": "PT90M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Jeju Aroma Therapy",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Back Full Body",
+                "description": "照顾身体的背面",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body · Abdomen Excluded",
+                "description": "全身（不含腹部）",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body Complete · Abdomen Included",
+                "description": "全身（含腹部）",
+                "duration": "PT130M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Facial",
+                "description": "仅脸部",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Back",
+                "description": "为脸部服务的身体疗程",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Full Body · Abdomen Excluded",
+                "description": "脸部＋全身（不含腹部）",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Aroma Sauna",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 200000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna",
+                "description": "矿物盐 · 手技 · 热能舱",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 300000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna · All-in-One",
+                "description": "每个步骤一气呵成，最后以矿物脸部护理收尾",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Add-ons",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Foot Therapy",
+                "description": "足部疗程",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Kids’ Growth Therapy",
+                "description": "儿童成长疗程",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mini Facial",
+                "description": "迷你脸部护理",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Scalp Therapy",
+                "description": "头皮疗程",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Add Time",
+                "description": "加时",
+                "duration": "PT30M"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://wa.me/821030721527",
+        "actionPlatform": [
+          "https://schema.org/DesktopWebPlatform",
+          "https://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "Reservation",
+        "name": "Spa treatment booking"
+      }
+    },
     "sameAs": [
       "https://www.instagram.com/_coco_aroma",
       "https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html"
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "zh-Hans",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "可以用什么语言沟通？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "我们以英文接待旅客，菜单与咨询也都有英文版本。用中文搭配翻译软件沟通也完全没问题 — 有任何不清楚的地方，随时发WhatsApp给我们。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要提前预约吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "建议提前一两天预约 — 傍晚的时段最先额满。当天想来的话请先发消息给我们； 有空房就欢迎光临。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以一起来吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以 — 我们有私人单人房，结伴前来也有双人、三人房。预约时请告诉我们人数。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要穿什么或带什么吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不需要特别准备。浴袍和需要的一切都已准备好。只要提早10分钟抵达享受足浴。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎么付款？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apple Pay、Mastercard、Visa等主要信用卡或现金 — 以韩元结账。 刷卡另加10% VAT。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要给小费吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不用 — 韩国没有给小费的习惯。一则温暖的评价对我们更有意义。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "精油有香味吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jeju Aroma Therapy使用水溶性、无香味的油，让您专注于疗愈师双手的工作。 结束时会将残留的油擦拭乾净。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "我怀孕了／有身体状况，还可以来吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "预约时请告诉我们，让我们为您准备合适的照顾 — 疗程细节也请与疗愈师咨询。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以带小孩吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "欢迎小孩在家长陪同下前来 — 菜单上有儿童成长疗程 Kids’ Growth Therapy（60分钟）。"
+        }
+      }
     ]
   }
   </script>
