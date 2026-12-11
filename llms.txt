@@ -1,13 +1,13 @@
 # SPA CoCoAroma (함덕코코아로마)
 
-> A private aroma spa near Hamdeok Beach on Jeju Island, South Korea. Bamboo therapy, Jeju aroma therapy with hot stones, and warm aroma sauna, in private rooms. English menu and consultation. Bookings by WhatsApp message.
+> A private aroma spa near Hamdeok Beach on Jeju Island, South Korea. Bamboo therapy, Jeju aroma therapy with hot stones, and warm aroma sauna, in private rooms. English menu and consultation. Bookings by WhatsApp message, or by LINE for guests from Japan, Taiwan and Hong Kong.
 
 ## Key facts
 
 - Location: 2F, Shinhyup Bank Building, 550 Sinbuk-ro, Jocheon-eup, Jeju-si, Jeju Island — a short walk from Hamdeok Beach
 - Address in Korean (for taxi drivers): 제주 제주시 조천읍 신북로 550 신협건물 2층 · 스파 코코아로마
 - Hours: 11:00–21:00 every day, last booking 21:00
-- Booking: WhatsApp +82 10-3072-1527 (https://wa.me/821030721527). Staff reply in English. Instagram DM also works: https://www.instagram.com/_coco_aroma
+- Booking: WhatsApp +82 10-3072-1527 (https://wa.me/821030721527), or LINE (https://line.me/ti/p/v2SKkwt7xD) — LINE is the main channel for guests from Japan, Taiwan and Hong Kong. Staff reply in English. Instagram DM also works: https://www.instagram.com/_coco_aroma
 - Shop phone (Korean): +82 64-783-8782
 - Payment: Apple Pay, Mastercard, Visa and all major cards, or cash, in Korean won. 10% VAT is added for card payments.
 - No deposit. Please give at least 12 hours' notice to change or cancel.
@@ -56,6 +56,7 @@
 
 ## Pages
 - [English](https://spacocoaroma.com/)
+- [日本語](https://spacocoaroma.com/ja/)
 - [繁體中文](https://spacocoaroma.com/zh-hant/)
 - [简体中文](https://spacocoaroma.com/zh-hans/)
 - [TripAdvisor reviews](https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html)

@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Progressive enhancement: only hide-for-animation when JS is active, with a safety reveal -->
+  <script>
+    document.documentElement.className += ' js';
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (!window.__mjsOk) {
+          var e = document.querySelectorAll('.reveal');
+          for (var i = 0; i < e.length; i++) e[i].classList.add('in');
+        }
+      }, 1500);
+    });
+  </script>
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZWY03XW4JC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZWY03XW4JC');
+  </script>
+
+  <title>SPA CoCoAroma — 濟州咸德海水浴場旁的芳療SPA</title>
+  <meta name="description" content="位於濟州咸德海水浴場旁的私人芳療SPA。竹子療程、芳香桑拿、濟州芳香療法 — 英文菜單，WhatsApp預約。">
+
+  <link rel="canonical" href="https://spacocoaroma.com/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://spacocoaroma.com/">
+  <link rel="alternate" hreflang="ja" href="https://spacocoaroma.com/ja/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://spacocoaroma.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://spacocoaroma.com/zh-hans/">
+  <link rel="alternate" hreflang="x-default" href="https://spacocoaroma.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://spacocoaroma.com/zh-hant/">
+  <meta property="og:title" content="SPA CoCoAroma — 濟州咸德海水浴場旁的芳療SPA">
+  <meta property="og:description" content="以濟州的觸感，拂去時間留下的痕跡。英文菜單 · WhatsApp預約。">
+  <meta property="og:image" content="https://spacocoaroma.com/assets/img/hero.jpg">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;500;600&family=Noto+Serif+KR:wght@500&family=Noto+Serif+TC:wght@500&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261211">
+  <link rel="preload" as="image" href="../assets/img/hero.jpg">
+
+  <script type="application/ld+json" id="ld-spa">
+  {
+    "@context": "https://schema.org",
+    "@type": "DaySpa",
+    "@id": "https://spacocoaroma.com/#spa",
+    "name": "SPA CoCoAroma",
+    "alternateName": [
+      "함덕코코아로마",
+      "코코아로마",
+      "Hamdeok CoCoAroma",
+      "CoCoAroma Spa Jeju"
+    ],
+    "url": "https://spacocoaroma.com/zh-hant/",
+    "inLanguage": "zh-Hant",
+    "description": "位於韓國濟州島咸德海水浴場旁的私人芳療SPA。竹子療程（Signature Reset）、濟州芳香療法與熱石、芳香桑拿。英文菜單與諮詢，WhatsApp預約。",
+    "image": [
+      "https://spacocoaroma.com/assets/img/hero.jpg",
+      "https://spacocoaroma.com/assets/img/traveler.jpg"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2F, Shinhyup Bank Building, 550 Sinbuk-ro, Jocheon-eup",
+      "addressLocality": "Jeju-si",
+      "addressRegion": "Jeju-do",
+      "addressCountry": "KR"
+    },
+    "hasMap": "https://maps.google.com/?q=SPA+CoCoAroma+550+Sinbuk-ro+Jocheon-eup+Jeju",
+    "telephone": "+82-64-783-8782",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "telephone": "+82-10-3072-1527",
+        "url": "https://wa.me/821030721527",
+        "availableLanguage": [
+          "English",
+          "Korean"
+        ],
+        "description": "Bookings and questions by WhatsApp message"
+      }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "21:00"
+      }
+    ],
+    "priceRange": "₩50,000–₩300,000",
+    "currenciesAccepted": "KRW",
+    "paymentAccepted": "Cash, Credit Card, Apple Pay",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Treatments",
+      "itemListElement": [
+        {
+          "@type": "OfferCatalog",
+          "name": "Signature Reset",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Deep Renewal",
+                "description": "輕柔加溫的竹子",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Face Reset · Clear Renewal",
+                "description": "冰鎮竹子，適合敏感肌膚",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head",
+                "description": "從頸椎到頭皮",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Neck & Head · All-in-One",
+                "description": "頸、肩、頭皮一氣呵成",
+                "duration": "PT90M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 120000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Focused Body",
+                "description": "以背部為中心的集中放鬆",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 150000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Bamboo Full Body",
+                "description": "全身長期累積的緊繃",
+                "duration": "PT90M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Jeju Aroma Therapy",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Back Full Body",
+                "description": "照顧身體的背面",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body · Abdomen Excluded",
+                "description": "全身（不含腹部）",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full Body Complete · Abdomen Included",
+                "description": "全身（含腹部）",
+                "duration": "PT130M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 100000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Facial",
+                "description": "僅臉部",
+                "duration": "PT70M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 130000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Back",
+                "description": "為臉部服務的身體療程",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 160000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Face + Full Body · Abdomen Excluded",
+                "description": "臉部＋全身（不含腹部）",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Aroma Sauna",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 200000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna",
+                "description": "礦物鹽 · 手技 · 熱能艙",
+                "duration": "PT100M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 300000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warm Aroma Sauna · All-in-One",
+                "description": "每個步驟一氣呵成，最後以礦物臉部護理收尾",
+                "duration": "PT130M"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Add-ons",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Foot Therapy",
+                "description": "足部療程",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 80000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Kids’ Growth Therapy",
+                "description": "兒童成長療程",
+                "duration": "PT60M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mini Facial",
+                "description": "迷你臉部護理",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Scalp Therapy",
+                "description": "頭皮療程",
+                "duration": "PT30M"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": 50000,
+              "priceCurrency": "KRW",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Add Time",
+                "description": "加時",
+                "duration": "PT30M"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "potentialAction": {
+      "@type": "ReserveAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://wa.me/821030721527",
+        "actionPlatform": [
+          "https://schema.org/DesktopWebPlatform",
+          "https://schema.org/MobileWebPlatform"
+        ]
+      },
+      "result": {
+        "@type": "Reservation",
+        "name": "Spa treatment booking"
+      }
+    },
+    "sameAs": [
+      "https://www.instagram.com/_coco_aroma",
+      "https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html"
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "zh-Hant",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "可以用什麼語言溝通？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "我們以英文接待旅客，菜單與諮詢也都有英文版本。用中文搭配翻譯軟體溝通也完全沒問題 — 有任何不清楚的地方，隨時傳WhatsApp給我們。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要提前預約嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "建議提前一兩天預約 — 傍晚的時段最先額滿。當天想來的話請先傳訊息給我們； 有空房就歡迎光臨。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以一起來嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以 — 我們有私人單人房，結伴前來也有雙人、三人房。預約時請告訴我們人數。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要穿什麼或帶什麼嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不需要特別準備。浴袍和需要的一切都已準備好。只要提早10分鐘抵達享受足浴。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎麼付款？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apple Pay、Mastercard、Visa等主要信用卡或現金 — 以韓元結帳。 刷卡另加10% VAT。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "需要給小費嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不用 — 韓國沒有給小費的習慣。一則溫暖的評價對我們更有意義。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "精油有香味嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jeju Aroma Therapy使用水溶性、無香味的油，讓您專注於療癒師雙手的工作。 結束時會將殘留的油擦拭乾淨。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "我懷孕了／有身體狀況，還可以來嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "預約時請告訴我們，讓我們為您準備合適的照顧 — 療程細節也請與療癒師諮詢。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以帶小孩嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "歡迎小孩在家長陪同下前來 — 菜單上有兒童成長療程 Kids’ Growth Therapy（60分鐘）。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip" href="#choose">跳到內容</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a class="nav-brand" href="#top">SPA CoCoAroma</a>
+    <nav class="nav-links" aria-label="頁面區塊">
+      <a href="#treatments">療程</a>
+      <a href="#experience">體驗</a>
+      <a href="#visit">交通</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <div class="nav-right">
+      <nav class="lang" aria-label="Language">
+        <a href="../" hreflang="en" lang="en">EN</a>
+        <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+        <a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁</a>
+        <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简</a>
+      </nav>
+      <a class="btn btn-solid nav-cta" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">WhatsApp預約</a>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ============ 1 · HERO ============ -->
+  <section class="hero">
+    <img class="hero-img" src="../assets/img/hero.jpg" alt="穿著浴袍的客人在SPA溫暖的光線中休息" fetchpriority="high">
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">咸德 · 濟州島</p>
+      <h1>以濟州的觸感，<br>拂去時間留下的痕跡。</h1>
+      <p class="hero-sub">充滿 (Fullness) — 咸德海水浴場旁的私人芳療SPA。</p>
+      <ul class="chips" aria-label="小提醒">
+        <li>英文菜單</li>
+        <li>WhatsApp預約</li>
+        <li>可刷卡 · Apple Pay</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">WhatsApp預約</a>
+        <a class="btn btn-ghost" href="#choose">查看療程</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2 · FOR THE TRAVELER ============ -->
+  <section class="traveler" id="traveler">
+    <div class="traveler-text reveal">
+      <p class="eyebrow">給旅人</p>
+      <blockquote>
+        「身體在這裡，心卻在別處 — 還背著昨天的疲憊，已經在為明天做準備。
+        正是這段距離，悄悄耗盡了我們。」
+      </blockquote>
+      <p class="body-text">
+        想要完整地感受當下，需要喚醒感官 — 釋放累積的，讓鮮活的東西取而代之。
+      </p>
+      <p class="body-text soft">
+        誕生於風從不停歇的濟州，這套療程隨著時間，依著在這裡生活的人們的身體逐漸成形。
+        藉由芳香的溫暖與濟州的觸感，讓身體裡累積的寒冷、乾燥的緊繃流走 —
+        這就是CoCoAroma的釋放哲學。
+      </p>
+    </div>
+    <figure class="traveler-photo reveal">
+      <img src="../assets/img/traveler.jpg" alt="客人安靜地坐在療程床邊" loading="lazy">
+    </figure>
+  </section>
+
+  <!-- ============ 3 · MOST TRAVELERS CHOOSE ============ -->
+  <section class="choose" id="choose">
+    <div class="section-head reveal">
+      <p class="eyebrow">不知道從哪裡開始？</p>
+      <h2>大多數旅客的選擇</h2>
+      <a class="menu-jump" href="#treatments">完整菜單與價格 — ₩100,000起 →</a>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <figure><img src="../assets/img/card-face.jpg" alt="沿著下顎線進行的溫熱竹子臉部療程" loading="lazy"></figure>
+        <div class="card-body">
+          <p class="tag">招牌</p>
+          <h3>Bamboo Face Reset</h3>
+          <p class="card-desc">溫熱的竹子釋放鎖在臉部的緊繃 — 讓臉部線條回到自然的樣子。</p>
+          <p class="card-hotcold"><span>Hot</span> 溫熱竹子 · <span>Cold</span> 冰鎮竹子，適合敏感肌膚</p>
+          <p class="card-note">由院長親自操作 — 每個時段只接待一位。</p>
+          <p class="meta">90分鐘 · ₩150,000</p>
+          <a class="card-link" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20Bamboo%20Face%20Reset%20(90%20min%2C%20HOT%20or%20COLD)%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">預約這個 →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <figure><img src="../assets/img/card-stone.jpg" alt="以雙手進行的肩部芳香療程" loading="lazy"></figure>
+        <div class="card-body">
+          <p class="tag">推薦</p>
+          <h3>Jeju Body Aroma Stone Therapy</h3>
+          <p class="card-desc">以溫熱的石頭與手技照顧全身（不含腹部）。</p>
+          <p class="meta">100分鐘 · ₩130,000</p>
+          <a class="card-link" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20Jeju%20Body%20Aroma%20Stone%20Therapy%20(100%20min)%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">預約這個 →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <figure><img src="../assets/img/card-body.jpg" alt="以溫熱竹棒進行的集中身體療程" loading="lazy"></figure>
+        <div class="card-body">
+          <p class="tag">時間不多的話</p>
+          <h3>Bamboo Focused Body</h3>
+          <p class="card-desc">以背部為中心的集中放鬆 — 竹子的溫熱能量化開深藏在肌肉裡的緊結。</p>
+          <p class="meta">60分鐘 · ₩120,000</p>
+          <a class="card-link" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20Bamboo%20Focused%20Body%20(60%20min)%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">預約這個 →</a>
+        </div>
+      </article>
+    </div>
+    <p class="choose-note reveal">第一次來嗎？<a href="https://wa.me/821030721527?text=Hello!%20It%27s%20my%20first%20visit%20to%20SPA%20CoCoAroma%20—%20could%20you%20help%20me%20choose%20a%20treatment%3F" target="_blank" rel="noopener">傳WhatsApp給我們</a> — 我們幫你選。</p>
+  </section>
+
+  <!-- ============ 4 · TREATMENTS & PRICES ============ -->
+  <section class="menu" id="treatments">
+    <div class="section-head reveal">
+      <p class="eyebrow">療程與價格</p>
+      <h2>菜單</h2>
+    </div>
+
+    <!-- Signature Reset -->
+    <div class="menu-cat reveal">
+      <div class="menu-cat-head">
+        <h3>Signature Reset</h3>
+        <span class="vat-note">刷卡另加10% VAT</span>
+        <span class="cat-kicker">[ 純素 &amp; 竹子 ]</span>
+      </div>
+      <div class="triptych">
+        <div><h4>Face Reset</h4><p>當臉需要煥然一新 — 自然的輪廓回來了。</p></div>
+        <div><h4>Cervical Reset</h4><p>當緊繃的脖子讓頭感覺沉重 — 自然的輕盈回來了。</p></div>
+        <div><h4>Body Reset</h4><p>當全身需要重新開始 — 自然的流動回來了。</p></div>
+      </div>
+      <ul class="rows">
+        <li class="row"><div class="row-name">Bamboo Face Reset · Deep Renewal <span class="pill">Hot</span><span class="row-note">輕柔加溫的竹子</span></div><div class="row-meta">90分鐘 · ₩150,000</div></li>
+        <li class="row"><div class="row-name">Bamboo Face Reset · Clear Renewal <span class="pill">Cold</span><span class="row-note">冰鎮竹子，適合敏感肌膚</span></div><div class="row-meta">90分鐘 · ₩150,000</div></li>
+        <li class="row"><div class="row-name">Bamboo Neck &amp; Head<span class="row-note">從頸椎到頭皮</span></div><div class="row-meta">60分鐘 · ₩120,000</div></li>
+        <li class="row"><div class="row-name">Bamboo Neck &amp; Head · All-in-One <span class="pill">礦物球</span><span class="row-note">頸、肩、頭皮一氣呵成</span></div><div class="row-meta">90分鐘 · ₩150,000</div></li>
+        <li class="row"><div class="row-name">Bamboo Focused Body <span class="pill">背部</span><span class="row-note">以背部為中心的集中放鬆</span></div><div class="row-meta">60分鐘 · ₩120,000</div></li>
+        <li class="row"><div class="row-name">Bamboo Full Body<span class="row-note">全身長期累積的緊繃</span></div><div class="row-meta">90分鐘 · ₩150,000</div></li>
+      </ul>
+      <p class="cat-foot">
+        所有竹子療程皆由院長親自操作 — 每個時段只接待一位，請提早預約。
+      </p>
+    </div>
+
+    <!-- Jeju Aroma Therapy -->
+    <div class="menu-cat reveal">
+      <div class="menu-cat-head">
+        <h3>Jeju Aroma Therapy</h3>
+        <span class="vat-note">刷卡另加10% VAT</span>
+        <span class="cat-kicker">手技 · 精油</span>
+      </div>
+      <p class="cat-intro">
+        以濟州的方式發展出的手技與精油。指尖與精油一起移動，慢慢化開變硬的地方。
+      </p>
+      <ul class="rows">
+        <li class="row"><div class="row-name">Back Full Body <span class="pill">局部</span><span class="row-note">照顧身體的背面</span></div><div class="row-meta">70分鐘 · ₩100,000</div></li>
+        <li class="row"><div class="row-name">Full Body · Abdomen Excluded <span class="pill">熱石</span><span class="row-note">全身（不含腹部）</span></div><div class="row-meta">100分鐘 · ₩130,000</div></li>
+        <li class="row"><div class="row-name">Full Body Complete · Abdomen Included <span class="pill">熱石</span><span class="row-note">全身（含腹部）</span></div><div class="row-meta">130分鐘 · ₩160,000</div></li>
+        <li class="row"><div class="row-name">Facial<span class="row-note">僅臉部</span></div><div class="row-meta">70分鐘 · ₩100,000</div></li>
+        <li class="row"><div class="row-name">Face + Back<span class="row-note">為臉部服務的身體療程</span></div><div class="row-meta">100分鐘 · ₩130,000</div></li>
+        <li class="row"><div class="row-name">Face + Full Body · Abdomen Excluded <span class="pill">熱石</span><span class="row-note">臉部＋全身（不含腹部）</span></div><div class="row-meta">130分鐘 · ₩160,000</div></li>
+      </ul>
+      <p class="cat-foot">
+        使用水溶性芳香油。無香味，讓您專注於療癒師雙手的工作。結束時會將殘留的油擦拭乾淨。
+      </p>
+    </div>
+
+    <!-- Aroma Sauna -->
+    <div class="menu-cat reveal">
+      <div class="menu-cat-head">
+        <h3>Aroma Sauna</h3>
+        <span class="vat-note">刷卡另加10% VAT</span>
+        <span class="cat-kicker">溫暖 · 芳香 · 釋放</span>
+      </div>
+      <p class="cat-intro">
+        讓變硬的寒冷、乾燥緊繃隨著汗水離開身體的過程。溫暖的熱度與芳香的溫性帶來輕盈，
+        彷彿脫下了一件厚重的外套。
+      </p>
+      <ul class="rows">
+        <li class="row"><div class="row-name">Warm Aroma Sauna <span class="pill">全身</span><span class="row-note">礦物鹽 · 手技 · 熱能艙</span></div><div class="row-meta">100分鐘 · ₩200,000</div></li>
+        <li class="row"><div class="row-name">Warm Aroma Sauna · All-in-One <span class="pill">臉部＋全身</span><span class="row-note">每個步驟一氣呵成，最後以礦物臉部護理收尾</span></div><div class="row-meta">130分鐘 · ₩300,000</div></li>
+      </ul>
+    </div>
+
+    <!-- Add-ons -->
+    <div class="menu-cat reveal">
+      <div class="menu-cat-head">
+        <h3>Add-ons</h3>
+        <span class="cat-kicker">加購</span>
+      </div>
+      <ul class="rows rows-compact">
+        <li class="row"><div class="row-name">Foot Therapy<span class="row-note">足部療程</span></div><div class="row-meta">60分鐘 · ₩80,000</div></li>
+        <li class="row"><div class="row-name">Kids’ Growth Therapy<span class="row-note">兒童成長療程</span></div><div class="row-meta">60分鐘 · ₩80,000</div></li>
+        <li class="row"><div class="row-name">Mini Facial <span class="pill">保濕</span><span class="row-note">迷你臉部護理</span></div><div class="row-meta">30分鐘 · ₩50,000</div></li>
+        <li class="row"><div class="row-name">Scalp Therapy<span class="row-note">頭皮療程</span></div><div class="row-meta">30分鐘 · ₩50,000</div></li>
+        <li class="row"><div class="row-name">Add Time<span class="row-note">加時</span></div><div class="row-meta">30分鐘 · ₩50,000</div></li>
+      </ul>
+    </div>
+
+    <!-- Traveler Pass -->
+    <aside class="pass reveal">
+      <div>
+        <p class="eyebrow">旅客會員</p>
+        <h3>Traveler Pass</h3>
+        <p class="pass-desc">含₩60,000額外儲值 · 每次刷卡回饋5% ·
+        可轉讓給家人朋友 · 購買起一年內有效</p>
+      </div>
+      <p class="pass-price">₩600,000</p>
+    </aside>
+
+    <p class="menu-foot reveal">
+      價格以韓元（₩）計。刷卡另加10% VAT。<br>
+      *療程細節請與療癒師諮詢。
+    </p>
+  </section>
+
+  <!-- ============ 5 · THE EXPERIENCE ============ -->
+  <section class="experience" id="experience">
+    <div class="section-head reveal">
+      <p class="eyebrow">體驗流程</p>
+      <h2>抵達之後</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <figure><img src="../assets/img/exp-footbath.jpg" alt="雙腳泡在溫暖的芳香足浴裡" loading="lazy"></figure>
+        <div>
+          <p class="step-no">Step 1</p>
+          <h3>足浴與茶</h3>
+          <p>溫水、芳香粉與精油 — 再加一杯熱茶。一直憋著的呼吸，開始慢慢平靜下來。</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <figure><img src="../assets/img/exp-consult.jpg" alt="客人在身體圖上填寫諮詢單" loading="lazy"></figure>
+        <div>
+          <p class="step-no">Step 2</p>
+          <h3>諮詢</h3>
+          <p>指出感覺沉重的地方。這裡不需要太多言語 — 身體自己會說話。</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <figure><img src="../assets/img/film-poster.jpg" alt="療癒師以溫暖的雙手進行療程" loading="lazy"></figure>
+        <div>
+          <p class="step-no">Step 3</p>
+          <h3>療程</h3>
+          <p>溫暖的手、溫熱的竹子、溫熱的油。我們釋放累積的東西。</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <figure><img src="../assets/img/exp-water.jpg" alt="木托盤上的一杯水" loading="lazy"></figure>
+        <div>
+          <p class="step-no">Step 4</p>
+          <h3>一杯水</h3>
+          <p>以一杯涼水結束。稍作休息，再走出門 — 更輕盈地。</p>
+        </div>
+      </li>
+    </ol>
+    <p class="experience-note reveal">
+      全部為私人包廂 — 三間單人房，結伴前來時也有雙人、三人房。
+      浴袍和需要的一切都已為您準備好。
+    </p>
+  </section>
+
+  <!-- ============ 6 · FILM ============ -->
+  <section class="film reveal" id="film">
+    <div class="section-head">
+      <p class="eyebrow">影片</p>
+      <h2>安靜地看看裡面</h2>
+    </div>
+    <button class="film-frame" type="button"
+            data-yt="-gO4gIE3Mek"
+            data-mp4=""
+            aria-label="播放影片">
+      <img src="../assets/img/traveler.jpg" alt="SPA CoCoAroma的療程室內部" loading="lazy">
+      <span class="film-overlay">
+        <span class="film-play" aria-hidden="true"></span>
+        <span class="film-note">一段療程如何展開</span>
+        <span class="film-soon">影片即將推出</span>
+      </span>
+    </button>
+  </section>
+
+  <!-- ============ 7 · REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="section-head reveal">
+      <p class="eyebrow">來自客人</p>
+      <h2>找到我們的旅客</h2>
+    </div>
+    <div class="quotes">
+      <blockquote class="reveal">
+        「員工會說一些英文，所以一切都解釋得很清楚。」
+        <cite>— 旅客評價，TripAdvisor（中譯）</cite>
+      </blockquote>
+      <blockquote class="reveal">
+        「很好找，就在咸德海水浴場旁邊。」
+        <cite>— 旅客評價，TripAdvisor（中譯）</cite>
+      </blockquote>
+    </div>
+    <p class="reviews-link reveal">
+      <a href="https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html" target="_blank" rel="noopener">在TripAdvisor查看評價 →</a>
+    </p>
+  </section>
+
+  <!-- ============ 8 · HOW TO BOOK ============ -->
+  <section class="book" id="book">
+    <div class="section-head reveal">
+      <p class="eyebrow">如何預約</p>
+      <h2>一則訊息就夠了</h2>
+    </div>
+    <ol class="book-steps reveal">
+      <li>
+        <p class="step-no">1</p>
+        <h3>傳WhatsApp給我們</h3>
+        <p>點擊按鈕 — 會自動填好簡短的英文範本。只要填上姓名、日期和療程。</p>
+      </li>
+      <li>
+        <p class="step-no">2</p>
+        <h3>我們確認</h3>
+        <p>時間、療程和任何問題 — 我們會以英文回覆。</p>
+      </li>
+      <li>
+        <p class="step-no">3</p>
+        <h3>提早10分鐘抵達</h3>
+        <p>先從足浴開始。其他一切都已為您準備好。</p>
+      </li>
+    </ol>
+    <div class="book-cta reveal">
+      <a class="btn btn-solid btn-lg" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener">WhatsApp預約</a>
+      <p class="book-alt">WhatsApp +82 10-3072-1527 · 或在<a href="https://www.instagram.com/_coco_aroma" target="_blank" rel="noopener">Instagram</a>私訊我們</p>
+      <p class="book-hours">營業 11:00 – 21:00 · 最後預約 21:00</p>
+    </div>
+    <div class="policy reveal">
+      <h3>關於更改預約</h3>
+      <p>
+        我們不收訂金 — 這是對旅途中客人的一份體貼。如果行程有變，請至少在預約時間
+        <strong>12小時</strong>前告訴我們。臨時更改對我們這樣的小店來說很不容易，
+        懇請您體諒配合。
+      </p>
+      <p class="policy-pay">
+        可使用Apple Pay、Mastercard、Visa等主要信用卡，也可付現。
+        刷卡另加10% VAT。
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 9 · FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="section-head reveal">
+      <p class="eyebrow">你可能想問</p>
+      <h2>常見問題</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>可以用什麼語言溝通？</summary>
+        <p>我們以英文接待旅客，菜單與諮詢也都有英文版本。用中文搭配翻譯軟體溝通也完全沒問題 —
+        有任何不清楚的地方，隨時傳WhatsApp給我們。</p>
+      </details>
+      <details>
+        <summary>需要提前預約嗎？</summary>
+        <p>建議提前一兩天預約 — 傍晚的時段最先額滿。當天想來的話請先傳訊息給我們；
+        有空房就歡迎光臨。</p>
+      </details>
+      <details>
+        <summary>可以一起來嗎？</summary>
+        <p>可以 — 我們有私人單人房，結伴前來也有雙人、三人房。預約時請告訴我們人數。</p>
+      </details>
+      <details>
+        <summary>需要穿什麼或帶什麼嗎？</summary>
+        <p>不需要特別準備。浴袍和需要的一切都已準備好。只要提早10分鐘抵達享受足浴。</p>
+      </details>
+      <details>
+        <summary>怎麼付款？</summary>
+        <p>Apple Pay、Mastercard、Visa等主要信用卡或現金 — 以韓元結帳。
+        刷卡另加10% VAT。</p>
+      </details>
+      <details>
+        <summary>需要給小費嗎？</summary>
+        <p>不用 — 韓國沒有給小費的習慣。一則溫暖的評價對我們更有意義。</p>
+      </details>
+      <details>
+        <summary>精油有香味嗎？</summary>
+        <p>Jeju Aroma Therapy使用水溶性、無香味的油，讓您專注於療癒師雙手的工作。
+        結束時會將殘留的油擦拭乾淨。</p>
+      </details>
+      <details>
+        <summary>我懷孕了／有身體狀況，還可以來嗎？</summary>
+        <p>預約時請告訴我們，讓我們為您準備合適的照顧 — 療程細節也請與療癒師諮詢。</p>
+      </details>
+      <details>
+        <summary>可以帶小孩嗎？</summary>
+        <p>歡迎小孩在家長陪同下前來 — 菜單上有兒童成長療程 Kids’ Growth Therapy（60分鐘）。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ 10 · VISIT ============ -->
+  <section class="visit" id="visit">
+    <div class="section-head reveal">
+      <p class="eyebrow">交通位置</p>
+      <h2>從咸德海水浴場步行即到</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-info reveal">
+        <div class="visit-block">
+          <h3>地址</h3>
+          <p>濟州島 濟州市 朝天邑<br>新北路550 新協大樓2樓</p>
+          <p class="visit-en" lang="en">2F, Shinhyup Bank Building, 550 Sinbuk-ro, Jocheon-eup, Jeju-si</p>
+        </div>
+        <div class="taxi-box">
+          <p class="taxi-label">請出示給計程車／的士司機</p>
+          <p class="taxi-kr" lang="ko">제주 제주시 조천읍 신북로 550<br>신협건물 2층 · 스파 코코아로마</p>
+        </div>
+        <div class="visit-block">
+          <h3>營業時間</h3>
+          <p>營業 11:00 – 21:00<br>最後預約 21:00</p>
+        </div>
+        <div class="visit-block">
+          <h3>停車</h3>
+          <ul>
+            <li>咸德海水浴場入口的公營停車場 — 咸德轉乘公車站對面、U-Dream超市旁。</li>
+            <li>或多樂之日（Tous les Jours）大樓後方。</li>
+            <li>請勿停在정성치과（Jeongseong牙科）前面 — 會被拖吊。</li>
+          </ul>
+        </div>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=SPA+CoCoAroma+550+Sinbuk-ro+Jocheon-eup+Jeju" target="_blank" rel="noopener">在Google地圖開啟</a>
+      </div>
+      <div class="visit-map reveal">
+        <iframe
+          title="地圖 — SPA CoCoAroma，濟州咸德"
+          src="https://maps.google.com/maps?q=550%20Sinbuk-ro%2C%20Jocheon-eup%2C%20Jeju-si&z=16&ie=UTF8&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer-brand">SPA CoCoAroma</p>
+    <p class="footer-line">以濟州的觸感，拂去時間留下的痕跡 — 充滿 (Fullness)</p>
+    <nav class="footer-links" aria-label="連結">
+      <a href="https://wa.me/821030721527" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/_coco_aroma" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g297885-d32988429-Reviews-Hamdeok_Coco_Aroma-Jeju_Jeju_Island.html" target="_blank" rel="noopener">TripAdvisor</a>
+    </nav>
+    <p class="footer-fine">濟州島 濟州市 朝天邑 新北路550 新協大樓2樓<br>
+    營業 11:00 – 21:00 · © 2026 SPA CoCoAroma</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" href="https://wa.me/821030721527?text=Hello!%20I%27d%20like%20to%20book%20at%20SPA%20CoCoAroma%20:)%0A-%20Name:%20%0A-%20Date%20%26%20time:%20%0A-%20Treatment:%20%0A-%20Number%20of%20guests:%20" target="_blank" rel="noopener" aria-label="WhatsApp聯絡我們">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 4.5c-6.36 0-11.52 5.16-11.52 11.52 0 2.03.53 4.01 1.54 5.76L4.5 27.5l5.86-1.53a11.47 11.47 0 0 0 5.68 1.5h.01c6.35 0 11.51-5.16 11.51-11.52 0-3.08-1.2-5.97-3.37-8.14A11.44 11.44 0 0 0 16.04 4.5zm0 21.02h-.01c-1.72 0-3.4-.46-4.87-1.33l-.35-.21-3.48.91.93-3.39-.23-.35a9.55 9.55 0 0 1-1.47-5.13c0-5.28 4.3-9.57 9.58-9.57 2.56 0 4.96 1 6.77 2.8a9.52 9.52 0 0 1 2.8 6.77c0 5.28-4.3 9.57-9.57 9.57zm5.25-7.17c-.29-.14-1.7-.84-1.97-.94-.26-.1-.46-.14-.65.15-.19.29-.74.93-.91 1.12-.17.19-.34.22-.62.07-.29-.14-1.22-.45-2.32-1.43a8.64 8.64 0 0 1-1.6-1.99c-.17-.29-.02-.44.13-.59.13-.13.29-.34.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.65-1.56-.89-2.14-.23-.56-.47-.48-.65-.49h-.55c-.19 0-.5.07-.77.36-.26.29-1 .98-1 2.4 0 1.41 1.03 2.78 1.17 2.97.14.19 2.03 3.1 4.91 4.34.69.3 1.22.47 1.64.61.69.22 1.31.19 1.81.11.55-.08 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.19-.55-.34z"/></svg>
+  </a>
+
+  <script src="../assets/js/main.js?v=20261211"></script>
+</body>
+</html>

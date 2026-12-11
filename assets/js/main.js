@@ -49,16 +49,25 @@ window.__mjsOk = true; // signals the inline safety-reveal that main.js loaded
     if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
   }
 
-  // 1) WhatsApp click = the number that matters (fires instantly on click)
+  // 1) Booking click = the number that matters (fires instantly on click)
+  //    WhatsApp (EN / 简体) and LINE (日本語 / 繁體) are tracked separately.
+  function where(a) {
+    return a.closest('.wa-float') ? 'floating'
+         : a.closest('.card') ? 'treatment_card'
+         : a.closest('.hero') ? 'hero'
+         : a.closest('.nav') ? 'nav'
+         : a.closest('.book') ? 'book_section'
+         : 'other';
+  }
+  var lang = document.documentElement.lang || 'en';
   document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
     a.addEventListener('click', function () {
-      var where = a.closest('.wa-float') ? 'floating'
-                : a.closest('.card') ? 'treatment_card'
-                : a.closest('.hero') ? 'hero'
-                : a.closest('.nav') ? 'nav'
-                : a.closest('.book') ? 'book_section'
-                : 'other';
-      track('whatsapp_click', { location: where });
+      track('whatsapp_click', { location: where(a), page_lang: lang });
+    });
+  });
+  document.querySelectorAll('a[href*="line.me"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      track('line_click', { location: where(a), page_lang: lang });
     });
   });
 

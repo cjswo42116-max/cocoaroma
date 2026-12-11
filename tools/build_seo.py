@@ -18,20 +18,25 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://spacocoaroma.com"
 WA = "https://wa.me/821030721527"
+LINE = "https://line.me/ti/p/v2SKkwt7xD"
 
 PAGES = {
     "en": {
-        "file": "index.html", "url": f"{SITE}/", "lang": "en",
+        "file": "index.html", "url": f"{SITE}/", "lang": "en", "book": "whatsapp",
         "desc": ("Private aroma spa near Hamdeok Beach, Jeju Island, Korea. Bamboo therapy "
                  "(Signature Reset), Jeju aroma therapy with hot stones, and warm aroma sauna. "
                  "English menu and consultation. Book via WhatsApp."),
     },
+    "ja": {
+        "file": "ja/index.html", "url": f"{SITE}/ja/", "lang": "ja", "book": "line",
+        "desc": "韓国・済州島の咸徳（ハムドク）ビーチ近くのプライベートアロマスパ。バンブーセラピー（Signature Reset）、ホットストーンを使う済州アロマセラピー、アロマサウナ。英語メニューとカウンセリング、LINEで予約。",
+    },
     "zh-hant": {
-        "file": "zh-hant/index.html", "url": f"{SITE}/zh-hant/", "lang": "zh-Hant",
+        "file": "zh-hant/index.html", "url": f"{SITE}/zh-hant/", "lang": "zh-Hant", "book": "line",
         "desc": "位於韓國濟州島咸德海水浴場旁的私人芳療SPA。竹子療程（Signature Reset）、濟州芳香療法與熱石、芳香桑拿。英文菜單與諮詢，WhatsApp預約。",
     },
     "zh-hans": {
-        "file": "zh-hans/index.html", "url": f"{SITE}/zh-hans/", "lang": "zh-Hans",
+        "file": "zh-hans/index.html", "url": f"{SITE}/zh-hans/", "lang": "zh-Hans", "book": "whatsapp",
         "desc": "位于韩国济州岛咸德海水浴场旁的私人芳疗SPA。竹子疗程（Signature Reset）、济州芳香疗法与热石、芳香桑拿。英文菜单与咨询，WhatsApp预约。",
     },
 }
@@ -88,6 +93,26 @@ def build(key, cfg):
             } for name, mins, price, note in items],
         })
 
+    wa_contact = {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "telephone": "+82-10-3072-1527",
+        "url": WA,
+        "availableLanguage": ["English", "Korean"],
+        "description": "Bookings and questions by WhatsApp message",
+    }
+    line_contact = {
+        "@type": "ContactPoint",
+        "contactType": "reservations",
+        "url": LINE,
+        "availableLanguage": ["English", "Korean"],
+        "description": "Bookings and questions by LINE message (for guests from Japan, Taiwan and Hong Kong)",
+    }
+    if cfg["book"] == "line":
+        contacts, book_url = [line_contact, wa_contact], LINE
+    else:
+        contacts, book_url = [wa_contact, line_contact], WA
+
     spa = {
         "@context": "https://schema.org",
         "@type": "DaySpa",
@@ -107,14 +132,7 @@ def build(key, cfg):
         },
         "hasMap": "https://maps.google.com/?q=SPA+CoCoAroma+550+Sinbuk-ro+Jocheon-eup+Jeju",
         "telephone": "+82-64-783-8782",
-        "contactPoint": [{
-            "@type": "ContactPoint",
-            "contactType": "reservations",
-            "telephone": "+82-10-3072-1527",
-            "url": WA,
-            "availableLanguage": ["English", "Korean"],
-            "description": "Bookings and questions by WhatsApp message",
-        }],
+        "contactPoint": contacts,
         "openingHoursSpecification": [{
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -129,7 +147,7 @@ def build(key, cfg):
             "@type": "ReserveAction",
             "target": {
                 "@type": "EntryPoint",
-                "urlTemplate": WA,
+                "urlTemplate": book_url,
                 "actionPlatform": ["https://schema.org/DesktopWebPlatform",
                                    "https://schema.org/MobileWebPlatform"],
             },

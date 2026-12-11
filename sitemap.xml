@@ -5,6 +5,16 @@
     <loc>https://spacocoaroma.com/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://spacocoaroma.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://spacocoaroma.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://spacocoaroma.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://spacocoaroma.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spacocoaroma.com/"/>
+  </url>
+  <url>
+    <loc>https://spacocoaroma.com/ja/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spacocoaroma.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://spacocoaroma.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://spacocoaroma.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://spacocoaroma.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spacocoaroma.com/"/>
@@ -13,6 +23,7 @@
     <loc>https://spacocoaroma.com/zh-hant/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://spacocoaroma.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://spacocoaroma.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://spacocoaroma.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://spacocoaroma.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spacocoaroma.com/"/>
@@ -21,6 +32,7 @@
     <loc>https://spacocoaroma.com/zh-hans/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://spacocoaroma.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://spacocoaroma.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://spacocoaroma.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://spacocoaroma.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spacocoaroma.com/"/>
