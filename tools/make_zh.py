@@ -79,7 +79,13 @@ def to_hans(s):
     for a, b in WORDS:
         s = s.replace(a, b)
     # the Japanese switcher label must stay in Japanese script
-    return s.translate(CMAP).replace('lang="ja">日本语</a>', 'lang="ja">日本語</a>')
+    s = s.translate(CMAP).replace('lang="ja">日本语</a>', 'lang="ja">日本語</a>')
+    # mainland guests may not have WhatsApp: hotel front desk can phone the shop
+    s, n = re.subn(r'(<p class="book-alt">.*?</p>)',
+                   r'\1\n      <p class="book-alt book-hotel">没有WhatsApp？请酒店前台帮您致电预约：'
+                   r'<a href="tel:+82647838782">064-783-8782</a></p>', s, count=1, flags=re.S)
+    assert n == 1
+    return s
 
 
 for folder, html in (("zh-hant", to_line(TEMPLATE)), ("zh-hans", to_hans(TEMPLATE))):
