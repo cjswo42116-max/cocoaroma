@@ -141,7 +141,7 @@ def build(key, cfg):
         }],
         "priceRange": "₩50,000–₩300,000",
         "currenciesAccepted": "KRW",
-        "paymentAccepted": "Cash, Credit Card, Apple Pay",
+        "paymentAccepted": "Cash, Credit Card, Apple Pay, Alipay, WeChat Pay",
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Treatments", "itemListElement": catalog},
         "potentialAction": {
             "@type": "ReserveAction",
